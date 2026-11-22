@@ -24,10 +24,10 @@ private:
 	}
 };
 
-class dsu{
+class dsu_t{
 	std::vector<size_t> index;
 public:
-	explicit dsu(size_t capacity) :
+	explicit dsu_t(size_t capacity) :
 	index(capacity) 
 	{ 
 		std::iota(index.begin(), index.end(), 0); 
@@ -61,7 +61,7 @@ int main()
 
 	std::sort(input, input + m, std::greater<data>());
 
-	dsu mng(n * 2 + 15);
+	dsu_t mng(n * 2 + 15);
 
 	for (int32_t i = 0; i < m; ++i) {
 		mng.unite(input[i].a, input[i].b + n);

@@ -9,10 +9,10 @@ int32_t t, n, i, j, e, len;
 int32_t library[maxn];
 bool result;
 
-class dsu{
+class dsu_t{
 	std::vector<size_t> index;
 public:
-	explicit dsu(size_t capacity) :
+	explicit dsu_t(size_t capacity) :
 	index(capacity) 
 	{ 
 		std::iota(index.begin(), index.end(), 0); 
@@ -53,7 +53,7 @@ int main() {
 		std::cin >> n;
 
 		len = 0;
-		dsu eq(n + 5), ne(n + 5);
+		dsu_t eq(n + 5), ne(n + 5);
 		for (int32_t c = 0; c < n; ++ c) {
 			std::cin >> i >> j >> e;
 			commands[c] = {i, j, e};
