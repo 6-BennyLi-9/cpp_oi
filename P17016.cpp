@@ -29,7 +29,7 @@ class dsu_t {
 	std::vector<int32_t> index;
 public:
 	explicit dsu_t(int32_t capacity) :
-	index(capacity) 
+		index(capacity) 
 	{ 
 		std::iota(index.begin(), index.end(), 0); 
 	}
